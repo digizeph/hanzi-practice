@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fffaf0" />
+    <title>Hanzi Practice</title>
+    <meta name="description" content="A simple simplified-Chinese writing practice tool." />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-label="Chinese writing practice">
+        <div class="canvas-tools">
+          <span class="tool-title">汉字练习</span>
+          <button class="text-button" id="clear-button" type="button">Clear</button>
+        </div>
+        <div class="writing-canvas">
+          <div class="annotation-layer" id="annotation-layer" aria-hidden="true"></div>
+          <label class="sr-only" for="word-input">Type Chinese or English here</label>
+          <textarea
+            id="word-input"
+            class="raw-input"
+            rows="4"
+            maxlength="240"
+            autocomplete="off"
+            autocapitalize="sentences"
+            spellcheck="true"
+            placeholder="Type here"
+            aria-describedby="typing-tip"
+          ></textarea>
+        </div>
+        <div class="footer-tools">
+          <p class="typing-tip" id="typing-tip">Pinyin appears above Chinese characters. The grid helps with spacing.</p>
+          <button class="soft-button" id="say-button" type="button" disabled>Read aloud</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

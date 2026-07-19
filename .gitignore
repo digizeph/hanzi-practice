@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Cloudflare and local configuration
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+worker-configuration.d.ts
+
+# Logs and operating-system files
+*.log
+.DS_Store
